@@ -13,7 +13,7 @@ I focus on building data solutions that non-technical users can act on, from cle
 ### 🌱 [AgroBene – Crop Yield Analysis System](https://github.com/alyeiarh/Agrobene-crop-yield-prediction-system)
 *Final Year Project*
 
-A web system that reviews each crop season after harvest. It checks whether the yield was Low or Normal, explains which conditions caused it, and suggests what to change next season.
+A web system that helps farm managers understand why a crop season did poorly and how to do better next time. After harvest, it checks whether the yield was Low or Normal, points out the conditions behind a low yield, and gives a practical fix for the next season. This helps farm teams avoid repeating the same mistakes and plan strategy with data.
 
 `Python` `Scikit-learn` `Streamlit` `OpenWeather API`
 
