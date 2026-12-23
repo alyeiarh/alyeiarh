@@ -3,6 +3,7 @@
 I'm a final-year **Computer Science (Hons.)** student at **UiTM**, specializing in **Big Data**.
 
 I focus on building data solutions that non-technical users can act on, from cleaning and modelling data to presenting the results in clear dashboards.
+
 🎯 **Open to internships in data analytics, data science and data engineering from March 2027.**
 
 ---
