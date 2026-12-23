@@ -19,7 +19,7 @@ A web system that helps farm managers understand why a crop season did poorly an
 
 ### 📊 [Sales Performance Analysis (2024) – Power BI](https://github.com/alyeiarh/Sales-Performance_2024_PowerBI)
 
-A 3-page Power BI report on RM405K of sales. It shows where profit really comes from and gives practical suggestions, such as where discounts work and where they don't.
+A Power BI report that helps a sales team see which products, regions and discounts actually bring in profit. It analyzes RM405K of sales across 3 pages and turns the findings into clear actions, such as focusing discounts on Sports and keeping most discounts at 20% or below. 
 
 `Power BI` `Power Query` `DAX`
 
