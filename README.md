@@ -15,7 +15,7 @@ I focus on building data solutions that non-technical users can act on, from cle
 
 A web system that helps farm managers understand why a crop season did poorly and how to do better next time. After harvest, it checks whether the yield was Low or Normal, points out the conditions behind a low yield, and gives a practical fix for the next season. This helps farm teams avoid repeating the same mistakes and plan strategy with data.
 
-`Python` `Scikit-learn` `Streamlit` `OpenWeather API`
+`Python` `Scikit-learn` `Streamlit` `OpenWeather API` `Random Forest` `Clustering`
 
 ### 📊 [Sales Performance Analysis (2024) – Power BI](https://github.com/alyeiarh/Sales-Performance_2024_PowerBI)
 
