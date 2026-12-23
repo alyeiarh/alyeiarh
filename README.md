@@ -2,8 +2,7 @@
 
 I'm a final-year **Computer Science (Hons.)** student at **UiTM**, specializing in **Big Data**.
 
-I focus on building data solutions that non-technical users can act on, from cleaning and modelling data to presenting the results in clear dashboards. For my Final Year Project, I built AgroBene, a crop yield analysis system where each result comes with the conditions behind it and a recommended fix for the next season.
-
+I focus on building data solutions that non-technical users can act on, from cleaning and modelling data to presenting the results in clear dashboards.
 🎯 **Open to internships in data analytics, data science and data engineering from March 2027.**
 
 ---
