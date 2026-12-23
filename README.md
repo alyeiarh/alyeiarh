@@ -1,8 +1,8 @@
-# Hi, I'm Alyeia 👋
+# Hi, I'm Alyeia Rahman 👋
 
 I'm a final-year **Computer Science (Hons.)** student at **UiTM**, specializing in **Big Data**.
 
-Most of my work is about turning raw data into clear answers, whether that's a dashboard, a prediction model or a simple report that helps people decide what to do next.
+I focus on building data solutions that non-technical users can act on, from cleaning and modelling data to presenting the results in clear dashboards. For my Final Year Project, I built AgroBene, a crop yield analysis system where each result comes with the conditions behind it and a recommended fix for the next season.
 
 🎯 **Open to internships in data analytics, data science and data engineering from March 2027.**
 
@@ -36,7 +36,7 @@ An interactive dashboard built within 22 hours that helps HR teams spot absence 
 
 - **Programming:** Python (Pandas, NumPy, Scikit-learn), SQL, Java
 - **Data Analysis & Visualization:** Power BI, Power Query, DAX, Microsoft Excel
-- **Machine Learning:** Classification, Regression, Clustering
+- **Machine Learning:** Classification, Clustering
 - **Database:** MySQL, Oracle Database
 - **Tools:** Streamlit, GitHub, Visual Studio Code
 
